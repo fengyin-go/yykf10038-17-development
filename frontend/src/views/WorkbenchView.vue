@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <router-link
+          v-if="meta.key === 'observation'"
+          class="btn"
+          data-testid="joint-review-entry"
+          to="/joint-review"
+        >
+          联合巡查合并审核
+        </router-link>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>
